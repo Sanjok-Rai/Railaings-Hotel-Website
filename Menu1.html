@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> RAYLINGS HOTEL</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style2.css">
+        
+        <style>
+        body, html {height: 100%}
+        body,h1,h2,h3,h4,h5,h6 {font-family:'Times New Roman', Times, serif }
+        .menu {display: none}
+        </style>
+      </head>
+        
+    <body>
+       
+                    <!---------navbar--------->
+                         <div class="navbar">
+                         <div class="logo"><h1>SAKDS</h1></div>
+                         <div class="nav-menu">
+                            <li><a href="index.html">Home</a></li>
+                            
+                            <li><a href="staff.html">Staff</a></li>
+                            <li><a href="Menu1.html">Menu</a></li>
+        
+                            
+                            <li><a href="contact us.html">Contact</a></li>
+                         </div>
+                   </div>
+
+
+<!-- Menu Container -->
+<div class="w3-container w3-black w3-padding-64 w3-xxlarge" id="menu">
+  <div class="w3-content">
+  
+    <h1 class="w3-center w3-jumbo" style="margin-bottom:64px">THE MENU</h1>
+    <div class="w3-row w3-center w3-border w3-border-dark-grey">
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Breakfast Menu');" id="myLink">
+        <div class="w3-col s4 tablink w3-padding-large w3-hover-red">Breakfast Menu</div>
+      </a>
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Lunch Menu');">
+        <div class="w3-col s4 tablink w3-padding-large w3-hover-red">Lunch Menu</div>
+      </a>
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Dinner Menu');">
+        <div class="w3-col s4 tablink w3-padding-large w3-hover-red">Dinner Menu</div>
+      </a>
+    </div>
+
+    <div id="Breakfast Menu" class="w3-container menu w3-padding-32 w3-white">
+      <h1><b>Coffee</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs45</span></h1>
+     
+      <hr>
+   
+      <h1><b> Pancakes or waffles with butter or syrup</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs100</span></h1>
+     
+      <hr>
+      
+      <h1><b>Toast with butter or jam/jellies</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs70</span></h1>
+    
+      <hr>
+
+      <h1><b>Bacon</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs90</span></h1>
+     
+      <hr>
+
+      <h1><b> Potatoes or hashbrowns</b> <span class="w3-tag w3-red w3-round">Hot!</span><span class="w3-right w3-tag w3-dark-grey w3-round">Rs85</span></h1>
+      
+      <hr>
+
+      <h1><b>Parma</b> <span class="w3-tag w3-grey w3-round">New</span><span class="w3-right w3-tag w3-dark-grey w3-round">Rs50</span></h1>
+  
+    </div>
+
+    <div id="Lunch Menu" class="w3-container menu w3-padding-32 w3-white">
+      <h1><b>Dumplings</b> <span class="w3-tag w3-grey w3-round">Popular</span> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs105</span></h1>
+     
+      <hr>
+   
+      <h1><b>Roti/puri Tarkari</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs125</span></h1>
+     
+      <hr>
+      
+      <h1><b>Laughing</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs110</span></h1>
+    
+      <hr>
+
+      <h1><b>Pasta</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs100</span></h1>
+      <hr>
+      <h1><b>Samosa Tarkari</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs110</span></h1>
+      <hr>
+      <h1><b>Mutton Sekwa</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs150</span></h1>
+
+     
+    </div>
+
+
+    <div id="Dinner Menu" class="w3-container menu w3-padding-32 w3-white">
+      <h1><b>Today's Soup</b> <span class="w3-tag w3-grey w3-round">Seasonal</span><span class="w3-right w3-tag w3-dark-grey w3-round">Rs210</span></h1>
+      
+      <hr>
+   
+      <h1><b>Dal Bhat Masu Thali set</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs300</span></h1>
+      
+      <hr>
+      
+      <h1><b>Dhindho or Dhido with Mutton soup</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs300</span></h1>
+    
+      <hr>
+      
+      <h1><b>Mutton biriyani</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs250</span></h1>
+      <hr>
+      <h1><b>Nepali veg Thali Set</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs280</span></h1>
+      <hr>
+      <h1><b>Aalu Paratha</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Rs205</span></h1>
+      
+    </div><br>
+
+  </div>
+</div>
+<script>
+  // Tabbed Menu
+  function openMenu(evt, menuName) {
+    var i, x, tablinks;
+    x = document.getElementsByClassName("menu");
+    for (i = 0; i < x.length; i++) {
+       x[i].style.display = "none";
+    }
+    tablinks = document.getElementsByClassName("tablink");
+    for (i = 0; i < x.length; i++) {
+       tablinks[i].className = tablinks[i].className.replace(" w3-red", "");
+    }
+    document.getElementById(menuName).style.display = "block";
+    evt.currentTarget.firstElementChild.className += " w3-red";
+  }
+  document.getElementById("myLink").click();
+  </script>
+</body>
+</html>
